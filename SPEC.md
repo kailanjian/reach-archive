@@ -38,6 +38,9 @@ are places where the published text and Whisper have different words.
   fixes except "still reeling" and "as good a day as any".
 - Known gap: a guest's reply can still be credited to the host (episode 10, 03:40).
 
+To measure real error rates, run `python3 scripts/review.py` and do the listening
+test it builds (about 10 minutes). No results are recorded here yet.
+
 Don't lower the thresholds in `reconcile.py` just to raise agreement with Whisper;
 that improves the score without showing the text is more accurate.
 
