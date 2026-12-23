@@ -34,7 +34,12 @@
     "audio": "episodes/episode-003.m4a"
   },
   "4": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Sunny",
+      "S3": "Will",
+      "S4": "Chris"
+    },
     "title": "Why Serving Early Accelerates Student Discipleship (ft. Will and Chris Wu)",
     "date": "2023-06-23",
     "duration": "00:32:01",
