@@ -59,7 +59,12 @@
     "audio": "episodes/episode-005.m4a"
   },
   "6": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Sunny",
+      "S3": "Joseph",
+      "S4": "Hyunjung"
+    },
     "title": "Junior Colleges: The Untapped Mission Field (ft. Joseph and Hyunjung Yu)",
     "date": "2023-07-07",
     "duration": "00:44:15",
