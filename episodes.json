@@ -279,7 +279,12 @@
     "audio": "episodes/episode-024.m4a"
   },
   "25": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Sunny",
+      "S3": "Naomi",
+      "S4": "Jeremy"
+    },
     "title": "How Student-Led Watch Parties (The Chosen) Are Reaching Spiritually Open Gen Z (ft. Jeremy and Naomi Wan)",
     "date": "2025-09-21",
     "duration": "00:31:00",
