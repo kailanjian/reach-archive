@@ -97,7 +97,12 @@
     "audio": "episodes/episode-009.m4a"
   },
   "10": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Sunny",
+      "S3": "Jon",
+      "S4": "Carol"
+    },
     "title": "Summer on Mission: How a Three-Week Trip Can Transform College Students for Life (ft. Jon and Carol Chou)",
     "date": "2023-08-07",
     "duration": "00:38:23",
