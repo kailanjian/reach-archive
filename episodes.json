@@ -63,7 +63,9 @@
     "audio": "episodes/episode-006.m4a"
   },
   "7": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "How to Think Out of the Box in College Ministry",
     "date": "2023-07-12",
     "duration": "00:19:43",
