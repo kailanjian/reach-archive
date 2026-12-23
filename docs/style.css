@@ -6,6 +6,6 @@ h1 { line-height: 1.25; }
 .meta, .note, footer, time { color: var(--muted); font-size: .9rem; }
 ol.episodes { list-style: none; padding: 0; }
 ol.episodes li { border-top: 1px solid var(--line); padding: 1rem 0; }
-.spotify { display: inline-block; border: 1px solid var(--line); border-radius: 2rem; padding: .35rem 1rem; text-decoration: none; }
+.spotify, .feedback { display: inline-block; margin-right: .5rem; border: 1px solid var(--line); border-radius: 2rem; padding: .35rem 1rem; text-decoration: none; }
 time { display: block; font-variant-numeric: tabular-nums; }
 footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; }

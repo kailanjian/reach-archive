@@ -4,6 +4,7 @@
     .venv/bin/python scripts/cleanup.py episodes/episode-001.m4a --episode 1
 
 Steps, in order:
+  0. where Whisper (second_opinion.py) heard something else, let the local model judge
   1. give every word a speaker from the diarizer timings
   2. split into sentences; drop "um"/"uh" and stutters ("I I", "a single a single")
   3. apply the fixed fixes in corrections.json
@@ -18,8 +19,13 @@ import json
 import os
 import re
 import subprocess
+import sys
 from collections import Counter
 from pathlib import Path
+
+from names import episode_names, fix_names, roster
+from reconcile import Scorer, reconcile
+from speakers import name_speakers
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "episode-transcriptions/raw"
@@ -82,6 +88,11 @@ def remove_disfluencies(text: str) -> str:
                     changed = True
                 else:
                     i += 1
+    # False starts: "p publicity", "ha has" (a stub of the word that follows).
+    real = set("a i an am as at be by do go he if in is it me my no of oh on or so to up us we".split())
+    tokens = [t for t, nxt in zip(tokens, tokens[1:] + [""])
+              if not (0 < len(t) <= 2 and t.isalpha() and t.lower() not in real
+                      and bare(nxt).startswith(t.lower()) and len(bare(nxt)) > len(t))]
     text = " ".join(tokens).strip(" ,")
     return text[:1].upper() + text[1:]
 
@@ -150,10 +161,8 @@ def merge_edits(before: str, after: str) -> tuple[str, int]:
     return " ".join(out), refused
 
 
-def proofread(paras: list[dict], context: str) -> tuple[int, int]:
-    os.environ.setdefault("HF_HUB_OFFLINE", "1")
-    from mlx_lm import generate, load
-    model, tokenizer = load(LLM)
+def proofread(paras: list[dict], context: str, model, tokenizer) -> tuple[int, int]:
+    from mlx_lm import generate
     system = (
         "You proofread a transcript of a Christian college ministry podcast. Fix only clear speech "
         "recognition mistakes (wrong words that sound like the right ones), punctuation and "
@@ -194,16 +203,36 @@ def main() -> None:
     turns = json.loads((RAW / f"{args.audio.stem}.speakers.json").read_text())
     table = json.loads((ROOT / "corrections.json").read_text())
 
+    other_path = RAW / f"{args.audio.stem}.whisper.json"
+    model = tokenizer = None
+    if not args.no_llm:
+        os.environ.setdefault("HF_HUB_OFFLINE", "1")
+        from mlx_lm import load
+        model, tokenizer = load(LLM)
+        if not other_path.exists():
+            sys.exit("Run second_opinion.py first, or pass --no-llm.")
+        words, fixed = reconcile(words, json.loads(other_path.read_text()), Scorer(model, tokenizer),
+                                 episode_names(meta), meta["title"])
+        print(f"second opinion: {fixed} mishearings fixed")
+
     items = sentences(words, turns)
     for item in items:
-        item["text"] = apply_corrections(remove_disfluencies(item["text"]), table)
-    paras = paragraphs([i for i in items if i["text"]], silences(args.audio))
+        item["text"] = fix_names(remove_disfluencies(item["text"]), roster())
+        item["text"] = apply_corrections(item["text"], table)
+    items = [i for i in items if i["text"]]
+    paras = paragraphs(items, silences(args.audio))
 
-    if not args.no_llm:
-        changed, refused = proofread(paras, meta["description"])
+    if model:
+        changed, refused = proofread(paras, meta["description"], model, tokenizer)
         print(f"proofreader: {changed} paragraphs edited, {refused} risky edits refused")
         for para in paras:  # the fixed table has the last word
             para["text"] = apply_corrections(para["text"], table)
+        # Names typed into episodes.json by hand always win.
+        meta["speakers"] = {**name_speakers(items, meta, model, tokenizer), **meta.get("speakers", {})}
+        catalog_path = ROOT / "episodes.json"
+        catalog = json.loads(catalog_path.read_text())
+        catalog[str(args.episode)]["speakers"] = meta["speakers"]
+        catalog_path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n")
 
     # Label speakers only when there is more than one. Names come from episodes.json.
     labels = list(dict.fromkeys(p["speaker"] for p in paras))
