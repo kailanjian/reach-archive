@@ -265,7 +265,12 @@
     "audio": "episodes/episode-023.m4a"
   },
   "24": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Sunny",
+      "S3": "Bryan",
+      "S4": "Andrea"
+    },
     "title": "How Low-Key Hangouts (Curbside Socials) Lead to Deeper Gospel Conversations (ft. Bryan and Andrea Mau)",
     "date": "2025-09-12",
     "duration": "00:36:52",
