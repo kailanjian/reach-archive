@@ -97,6 +97,39 @@ def remove_disfluencies(text: str) -> str:
     return text[:1].upper() + text[1:]
 
 
+YEAR_ENDS = {w: n for n, w in enumerate(
+    "ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(), 10)}
+UNITS = {w: n for n, w in enumerate("one two three four five six seven eight nine".split(), 1)}
+
+
+def tidy(text: str) -> str:
+    """Spelled-out years after "in"/"since" become digits; fix stray mid-sentence capitals."""
+    def year(match):
+        lead, rest = match.group(1), match.group(2).lower().replace("-", " ").split()
+        value = YEAR_ENDS.get(rest[0]) or 20 + UNITS.get(rest[-1], 0) * (len(rest) > 1)
+        return f"{lead} {2000 + value}"
+    teens, units = "|".join(YEAR_ENDS), "|".join(UNITS)
+    text = re.sub(rf"\b([Ii]n|[Ss]ince) twenty[ -]({teens}|twenty(?:[ -](?:{units}))?)\b", year, text)
+    return re.sub(r"\b(and|but|so) (Then|And|But|So|Also|Invite|Maybe)\b",
+                  lambda m: f"{m.group(1)} {m.group(2).lower()}", text)
+
+
+def fix_greetings(items: list[dict], names: dict[str, str]) -> int:
+    """Nobody greets themselves: "Hi, Pastor Manny" tagged as Manny is the next speaker."""
+    moved = 0
+    for i, item in enumerate(items):
+        name = names.get(item["speaker"])
+        if name and re.match(rf"(Hi|Hey|Hello|Thanks|Thank you),? (Pastor )?{name}\b", item["text"]):
+            following = next((x["speaker"] for x in items[i + 1:] if x["speaker"] != item["speaker"]), None)
+            if following:
+                item["speaker"] = following
+                moved += 1
+                # ...and so is the reply that goes with the greeting.
+                if i + 1 < len(items) and re.match(r"((It's )?(Good|Great|Glad) to be here|Thank you\.|For having)", items[i + 1]["text"]):
+                    items[i + 1]["speaker"] = following
+    return moved
+
+
 def apply_corrections(text: str, table: dict[str, str]) -> str:
     for wrong, right in table.items():
         if not wrong.startswith("_"):
@@ -146,7 +179,7 @@ def merge_edits(before: str, after: str) -> tuple[str, int]:
     out, refused = [], 0
     for op, i1, i2, j1, j2 in matcher.get_opcodes():
         if op == "equal":
-            out += new[j1:j2]
+            out += [o if n[-1] in ";:" and o[-1:] != n[-1] else n for o, n in zip(old[i1:i2], new[j1:j2])]
             continue
         joined = "".join(a[i1:i2]).replace("-", "") == "".join(b[j1:j2]).replace("-", "") != ""
         similar = (i2 - i1 == j2 - j1 == 1
@@ -220,19 +253,21 @@ def main() -> None:
         item["text"] = fix_names(remove_disfluencies(item["text"]), roster())
         item["text"] = apply_corrections(item["text"], table)
     items = [i for i in items if i["text"]]
+    if model:
+        # Names typed into episodes.json by hand always win.
+        meta["speakers"] = {**name_speakers(items, meta, model, tokenizer), **meta.get("speakers", {})}
+        fix_greetings(items, meta["speakers"])
+        catalog_path = ROOT / "episodes.json"
+        catalog = json.loads(catalog_path.read_text())
+        catalog[str(args.episode)]["speakers"] = meta["speakers"]
+        catalog_path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n")
     paras = paragraphs(items, silences(args.audio))
 
     if model:
         changed, refused = proofread(paras, meta["description"], model, tokenizer)
         print(f"proofreader: {changed} paragraphs edited, {refused} risky edits refused")
-        for para in paras:  # the fixed table has the last word
-            para["text"] = apply_corrections(para["text"], table)
-        # Names typed into episodes.json by hand always win.
-        meta["speakers"] = {**name_speakers(items, meta, model, tokenizer), **meta.get("speakers", {})}
-        catalog_path = ROOT / "episodes.json"
-        catalog = json.loads(catalog_path.read_text())
-        catalog[str(args.episode)]["speakers"] = meta["speakers"]
-        catalog_path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n")
+    for para in paras:  # the fixed table has the last word
+        para["text"] = tidy(apply_corrections(para["text"], table))
 
     # Label speakers only when there is more than one. Names come from episodes.json.
     labels = list(dict.fromkeys(p["speaker"] for p in paras))

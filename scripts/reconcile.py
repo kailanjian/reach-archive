@@ -12,6 +12,11 @@ NUMBERS = set("zero one two three four five six seven eight nine ten eleven twel
               "sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety "
               "hundred thousand first second third".split())
 
+COMMON = set("a i an am as at be by do go he if in is it me my no of oh on or so to up us we and the you "
+             "for but not are was all one two can god had has her his how its may new now our out see she too "
+             "use who why yes yet any let man did get got him own say way day big few lot like just know "
+             "that this with they from have what when then them well very also okay yeah here some more bit".split())
+
 # How much more probable (natural log) Whisper's reading must be to replace
 # Parakeet's: less is needed where Parakeet itself was unsure.
 GAIN_IF_UNSURE, GAIN_IF_SURE, SURE = 2.5, 6.0, 0.9
@@ -30,6 +35,13 @@ def differences(words: list[dict], other: list[dict]) -> list[tuple[int, int, li
     matcher = difflib.SequenceMatcher(None, [b for _, b in mine], [bare(t) for t in theirs], autojunk=False)
     result = []
     for op, i1, i2, j1, j2 in matcher.get_opcodes():
+        if op == "delete" and i2 - i1 <= 4:
+            # Whisper drops false starts. Offer to delete short spans holding a
+            # word stub ("imp", "re", "stud") that is not an everyday word.
+            first, last = mine[i1][0], mine[i2 - 1][0] + 1
+            if last - first == i2 - i1 and any(len(x) <= 4 and x not in COMMON for _, x in mine[i1:i2]):
+                result.append((first, last, []))
+            continue
         if op != "replace" or i2 - i1 > 5 or j2 - j1 > 5:
             continue
         a, b = [x for _, x in mine[i1:i2]], [bare(t) for t in theirs[j1:j2]]
@@ -77,7 +89,7 @@ def reconcile(words: list[dict], other: list[dict], scorer: Scorer, names: list[
     fixes = []
     for first, last, new in differences(words, other):
         old = [w["word"] for w in words[first:last]]
-        replacement = reshape(old, new)
+        replacement = reshape(old, new) if new else []
         left = " ".join(w["word"] for w in words[max(0, first - 30):first])
         right = " ".join(w["word"] for w in words[last:last + 12])
         scores = [scorer.logprob(context + left, " " + " ".join(x + [right])) for x in (old, replacement)]
@@ -85,8 +97,8 @@ def reconcile(words: list[dict], other: list[dict], scorer: Scorer, names: list[
         confidence = min(w.get("confidence", 1.0) for w in words[first:last])
         is_name = (any(t[:1].isupper() and bare(t) in known for t in new)
                    and not all(bare(t) in known for t in old))
-        needed = NAME_GAIN if is_name else GAIN_IF_UNSURE if confidence < SURE else GAIN_IF_SURE
-        accept = gain > needed
+        needed = GAIN_IF_SURE if not new else NAME_GAIN if is_name else GAIN_IF_UNSURE if confidence < SURE else GAIN_IF_SURE
+        accept = gain > needed and (new or confidence < SURE)
         if report is not None:
             report.append((accept, round(gain, 1), round(confidence, 2), " ".join(old), " ".join(replacement)))
         if accept:

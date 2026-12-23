@@ -2,7 +2,7 @@
 
 Speakers: Manny
 
-[00:11] Hello everyone, this is episode seven of the Reach Podcast. My name is Manny and I am currently at Potomac House for SLT servant leadership training. There are a lot of flying insects here, so I need to close my mouth when I walk and lot of deer, which means ticks, but that's okay.
+[00:11] Hello everyone, this is episode seven of the REACH Podcast. My name is Manny and I am currently at Potomac House for SLT servant leadership training. There are a lot of flying insects here, so I need to close my mouth when I walk and lot of deer, which means ticks, but that's okay.
 
 [00:28] Last night I actually saw a deer and we both looked at each other frightened. Both of us literally had that deer-in-headlights look before we both ran off. That was a funny moment.
 
@@ -14,11 +14,11 @@ Speakers: Manny
 
 [01:33] There are many ways to define this, but for the purposes of this podcast, I want to define it as that boundary that defines what we know and subsequently are comfortable operating in. Now, if you've ever seen the nine-dot puzzle, where you have three rows of three dots each, and without lifting your pen, using only four lines, you're supposed to connect all nine dots. Now, you should try it.
 
-[01:56] I used to ask kids to try and solve this, and I would watch them struggle because their first attempts involved sketching lines inside the imaginary square. But here's the trick: the answer doesn't lie inside the box. The correct solution requires you to draw lines that extend beyond the area defined by the dots—that is, outside the imaginary square.
+[01:56] I used to ask kids to try and solve this, and I would watch them struggle because their first attempts involved sketching lines inside the imaginary square. But here's the trick, the answer doesn't lie inside the box. The correct solution requires you to draw lines that extend beyond the area defined by the dots—that is, outside the imaginary square.
 
 [02:19] So to find new and better solutions to problems, one needs to be imaginative enough to think outside the boundaries, meaning to see beyond the obvious. This nine dot puzzle became popular in the sixties and seventies, and formed the genesis of this often-quoted phrase, "think out of the box," and has since become a catchphrase and even a cliché. But it is useful to demonstrate that we have these mental boundaries or self-imposed constraints that limit us from thinking beyond a predictable framework.
 
-[02:53] And when you don't allow yourself to think beyond a pre-existing framework, you definitely won't attempt anything beyond that framework. Now, when I was in fourth grade at Tower Elementary School in Torrance, California, where I grew up, I had a best friend at the time named Tom Mommery, and he and I would go to his garage after school and come up with some inventions using wood and whatever else we could find in his dad's workshop. I remember we did this; we did bring some of these half-baked ideas to class, and our teacher, Mrs. Lynn, allowed us to present these ideas for show and tell. Now, the reason me and my friend did this was because my hero at the time was Thomas Edison. I had read a biography titled *The Wizard of Menlo Park*, and I believe when all is was said and done, Edison had over a thousand patents.
+[02:53] And when you don't allow yourself to think beyond a pre-existing framework, you definitely won't attempt anything beyond that framework. Now, when I was in fourth grade at Tower Elementary School in Torrance, California, where I grew up, I had a best friend at the time named Tom Mommery, and he and I would go to his garage after school and come up with some inventions using wood and whatever else we could find in his dad's workshop. I remember we did this we did bring some of these half-baked ideas to class, and our teacher, Mrs. Lynn, allowed us to present these ideas for show and tell. Now, the reason me and my friend did this was because my hero at the time was Thomas Edison. I had read a biography titled *The Wizard of Menlo Park*, and I believe when all is was said and done, Edison had over a thousand patents.
 
 [03:42] The most famous, of course, being the most famous inventions being the light bulb, movie projector, and phonograph, which is like the first voice recorder. So, anyways, there was an interesting story of how Edison interviewed people for jobs. He would give them a bowl of soup and watch them eat.
 
@@ -26,7 +26,7 @@ Speakers: Manny
 
 [04:23] So an important quality for Edison to unlock creativity is to doubt the default or to question the constraints. That is testing if past assumptions are still valid. Now that's the key to out of the box thinking, whether we are aware of it or not.
 
-[04:38] We all have certain a certain knowledge base by which we make decisions. That box I talked about earlier. Yeah, understandably so, th without a growing knowledge base based on our own experience, either directly or indirectly, we might put ourselves in harm's way.
+[04:38] We all have certain a certain knowledge base by which we make decisions. That box I talked about earlier. Yeah, understandably so, without a growing knowledge base based on our own experience, either directly or indirectly, we might put ourselves in harm's way.
 
 [04:55] So we gain knowledge through indirect experience, whether it's from our years spent in school, in a classroom, and particularly in college, to learn what other people have thought, and discovered, and created, or from our own direct experience through our successes and our failures. And we have continued to add to that knowledge database over time, and with enough experience, we feel safe because, to some degree, we eventually figure things out that, as long as I don't venture outside of my experience, I'll be okay, and it's comfortable, stable place to be in. So to then go outside of the box is inherently risky because, naturally, as soon as you go outside of the box, you don't know what will happen, and with that, the possibility that you might fail.
 
@@ -40,7 +40,7 @@ Speakers: Manny
 
 [06:57] Now we can laugh about it now, and it's a story I like to tell, but at that time, it was pretty discouraging. Like, "What now?" "What if no one ever comes?"
 
-[07:07] What we needed was an out-of-the-box thinking, and it could have crushed us because we but it didn't because we quickly regrouped it, and it all started with a certain mindset, call it a strong belief that if we would think beyond the familiar and predictable, which would involve risk, of course, and be okay with the potential failure that comes with it, that we would eventually figure this out. Now, Thomas Edison was famously persistent. I believe he made around 3,000 attempts before finally producing the right filament for the light bulb that didn't burn out within the first thirty seconds. And in fact, lasted for about fourteen hours.
+[07:07] What we needed was an out-of-the-box thinking, and it could have crushed us because we but it didn't because we quickly regrouped it, and it all started with a certain mindset call it a strong belief that if we would think beyond the familiar and predictable, which would involve risk, of course, and be okay with the potential failure that comes with it, that we would eventually figure this out. Now, Thomas Edison was famously persistent. I believe he made around 3,000 attempts before finally producing the right filament for the light bulb that didn't burn out within the first thirty seconds. And in fact, lasted for about fourteen hours.
 
 [07:47] And he once said, after the one thousandth time, quote, "I didn't fail one thousand times, the light bulb was an invention with one thousand steps," like I like that. So thinking out of the box starts with having a certain mindset of building upon the failure, which enables you to think of other ways to get you out of your conundrum. So here is a mantra for you that has personally motivated me over the years.
 
@@ -52,7 +52,7 @@ Speakers: Manny
 
 [08:48] F stands for fill the void. That is find out areas that are not being maximized. Back in the day when Steve Sell and I were ministering together at Coin in Berkeley, we were trying to think of how to approach the fall.
 
-[09:01] Yes, we would do our usual Newston welcome night, but how could we meet more students? And it dawned on us that we never did anything during welcome week when all the freshmen were would arrive. It seems so obvious now, but back then we didn't do anything until welcome night.
+[09:01] Yes, we would do our usual Newston welcome night, but how could we meet more students? And it dawned on us that we never did anything during welcome week when all the freshmen would arrive. It seems so obvious now, but back then we didn't do anything until welcome night.
 
 [09:19] So that year we looked at the school calendar and we saw things like a magic show or some party, and we thought, "I think we can do better." So we decided, "Let's do our own welcome week events." Now that was revolutionary at the time.
 

@@ -23,6 +23,24 @@ the top of each page.
   the five conversation episodes (3, 4, 6, 8, 10), with an occasional turn given
   to the wrong person.
 
+## Quality
+
+`python3 scripts/quality.py` measures every transcript the same way. "Word swaps"
+are places where the published text and Whisper have different words.
+
+- The hand-checked original of episode 1 scored 0.99 per 100 words.
+- Episodes 1, 2, 5, 7, 8 and 9 score 0.38 to 0.94.
+- Episodes 3, 4, 6 and 10 (conversations) score 1.23 to 1.59. Their raw audio is
+  harder (Parakeet and Whisper differ about twice as often before cleanup). A
+  sample suggested most swaps are harmless ("gonna"/"going to", verb endings), but
+  nobody has listened, so treat these four as not yet proven equal to episode 1.
+- With its hand-written fixes switched off, the process recovered episode 1's
+  fixes except "still reeling" and "as good a day as any".
+- Known gap: a guest's reply can still be credited to the host (episode 10, 03:40).
+
+Don't lower the thresholds in `reconcile.py` just to raise agreement with Whisper;
+that improves the score without showing the text is more accurate.
+
 ## Rules
 
 - **Never commit audio.** `episodes/` and audio extensions are git-ignored.
@@ -90,7 +108,9 @@ GitHub issue: `gh issue list`.
 4. **Clean** (`cleanup.py`):
    - `reconcile.py`: where the two models differ and sound alike, Qwen3.5 4B scores
      both readings in context; Whisper's wins only if clearly more plausible.
+   - delete word stubs that Whisper did not hear (false starts such as "imp")
    - assign words to speakers; remove "um"/"uh", stutters and false starts
+   - move a self-greeting ("Hi, Pastor Manny" tagged as Manny) to the next speaker
    - fix near-miss full names of guests (`names.py`), then `corrections.json`
    - break paragraphs at speaker changes and silences (ffmpeg `silencedetect`;
      Parakeet's word timings hide pauses)
