@@ -17,10 +17,9 @@ the top of each page.
 
 ## Current state (23 December 2026)
 
-- Episode 1 (21:38, one speaker) is downloaded, transcribed, cleaned and on the site.
-- The feed had 54 episodes; the rest are not processed.
-- Speaker labelling has only been tested on synthetic voices, not on a real
-  multi-speaker episode.
+- Episodes are published by `scripts/publish.py`, which needs no outside AI service.
+  The pages that exist are the `episode-transcriptions/episode-NNN.md` files.
+- The first goal was episodes 1 to 10. The feed had 54.
 
 ## Rules
 
@@ -48,27 +47,32 @@ the top of each page.
 ## Usage
 
 ```sh
-scripts/setup.sh                      # once per machine
+scripts/setup.sh              # once per machine
+scripts/publish.py            # next unpublished episode, pushed to the website
+scripts/publish.py 12-15      # a range
+scripts/publish.py --latest   # newest in the feed
+scripts/publish.py --help     # --through, --no-push, --redo, --anyway
 python3 scripts/fetch_episode.py --list
-scripts/process_episode.sh 2          # fetch, transcribe, clean, build
 ```
 
-The individual steps:
+Plug in the charger for batches. Rerunning after an interruption is safe: finished
+episodes are skipped and a finished Whisper pass is reused.
+
+`publish.py` refuses to publish a transcript with an odd speaking rate, a large
+length mismatch between the two speech models, or a looping phrase. The rejected
+text is left in `episode-transcriptions/raw/*.rejected.md`.
+
+To correct a published episode: add the mishearing to `corrections.json`, or a
+speaker's name to `episodes.json` (hand-written names win), then:
 
 ```sh
-python3 scripts/fetch_episode.py 2
-python3 scripts/transcribe.py episodes/episode-002.m4a [--speakers 2]
-.venv/bin/python scripts/cleanup.py episodes/episode-002.m4a --episode 2 [--no-llm]
+.venv/bin/python scripts/cleanup.py episodes/episode-002.m4a --episode 2
 python3 scripts/build_site.py
+git add -A && git commit -m "Fix episode 2" && git push
 ```
 
-Some episodes are `.mp3`; use the file name that `fetch_episode.py` prints.
-
-After processing: read the transcript, name the speakers in `episodes.json`
-(`"speakers": {"S1": "Manny", "S2": "Guest name"}`), add any new mishearings to
-`corrections.json`, rerun `cleanup.py` and `build_site.py`, commit and push.
-Speaker IDs are printed in the transcript as "Speaker 1, 2, ..." in order of first
-appearance; match them to the `S1`, `S2` ids in `raw/*.speakers.json`.
+Readers report mistakes with the "Give feedback" button, which opens a pre-filled
+GitHub issue: `gh issue list`.
 
 ## How it works
 
@@ -77,11 +81,18 @@ appearance; match them to the `S1`, `S2` ids in `raw/*.speakers.json`.
 2. **Transcribe**: [FluidAudio](https://github.com/FluidInference/FluidAudio)
    v0.18.8 CLI running Parakeet TDT 0.6b v3 (CoreML) on the Neural Engine, in
    parallel with its offline speaker diarizer (pyannote segmentation + VBx).
-3. **Clean** (`cleanup.py`): assign words to speakers; remove "um"/"uh" and
-   stutters; apply `corrections.json`; break paragraphs at speaker changes and
-   silences found by ffmpeg `silencedetect` (Parakeet's word timings hide pauses);
-   proofread with Qwen3.5 4B (MLX, on the GPU).
-4. **Build**: plain HTML and CSS, no framework, no JavaScript.
+3. **Second opinion** (`second_opinion.py`): Whisper large-v3-turbo on the GPU,
+   prompted with the names expected in the episode.
+4. **Clean** (`cleanup.py`):
+   - `reconcile.py`: where the two models differ and sound alike, Qwen3.5 4B scores
+     both readings in context; Whisper's wins only if clearly more plausible.
+   - assign words to speakers; remove "um"/"uh", stutters and false starts
+   - fix near-miss full names of guests (`names.py`), then `corrections.json`
+   - break paragraphs at speaker changes and silences (ffmpeg `silencedetect`;
+     Parakeet's word timings hide pauses)
+   - proofread with Qwen3.5 4B, keeping only small safe edits
+   - `speakers.py`: the model matches voices to the hosts and "(ft. ...)" guests
+5. **Build** (`build_site.py`): plain HTML and CSS, no JavaScript.
 
 ## Performance (M1 Pro, 16 GB, on battery)
 
@@ -103,11 +114,15 @@ Single session, 5 runs each (Whisper: 1), so treat small differences as noise.
 - `transcribe.py` with speaker separation took 6.5 s for 10 minutes and 13.6 s for
   episode 1.
 - Diarizer choice: offline pyannote + VBx took 4.4 s per 10 minutes, Sortformer 67 s.
-- **The proofreader is now the slow, power-hungry step** (about 2 minutes for
-  episode 1, on the GPU). Use `--no-llm` when battery matters.
+- **The second opinion and the language model are now the slow, power-hungry
+  steps** (GPU). Episode 3 (31 min) took about 6 minutes end to end on battery.
+  `cleanup.py --no-llm` skips the language model for a quick draft.
 
 ## Accuracy notes
 
+- No transcript has been proofread against its audio end to end.
+- Automatic speaker names can be wrong. Glance at them on new episodes.
+- "Bums" in episode 1 is a real nickname used by the ministry, not a mistake.
 - Episode 1 was spot-checked against Whisper large-v3-turbo at doubtful places,
   not proofread against the audio end to end. Expect some errors.
 - Known unresolved phrases in episode 1: "We have ATR",
@@ -135,8 +150,7 @@ updates the site.
 
 ## Ideas for later (none started)
 
-- Process the remaining episodes (a batch script that skips finished ones).
-- Test speaker labels on a real multi-speaker episode, such as episode 3.
+- Publish the remaining episodes (`scripts/publish.py --through 54`, plugged in).
 - Search across transcripts; click a timestamp to jump to the audio.
 - Episode summaries and topic tags from the local model.
 - A second-opinion pass that flags words where Parakeet and Whisper disagree.

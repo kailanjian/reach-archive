@@ -22,6 +22,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -115,8 +116,21 @@ def publish(numbers: list[int]) -> None:
         print("Nothing new to commit.")
     else:
         run("git", "commit", "-qm", f"Publish episode {', '.join(map(str, numbers))}")
-    run("git", "pull", "--rebase", "--autostash", "-q")
-    run("git", "push", "-q")
+    push()
+
+
+def push() -> None:
+    """Send local commits. A failure is retried, and never stops the batch."""
+    for attempt in range(3):
+        try:
+            # Naming the branch avoids "git pull" tripping over a concurrent fetch.
+            run("git", "fetch", "-q", "origin", "main")
+            run("git", "rebase", "--autostash", "-q", "origin/main")
+            run("git", "push", "-q", "origin", "HEAD:main")
+            return
+        except subprocess.CalledProcessError:
+            time.sleep(5 * (attempt + 1))
+    print("Warning: could not push. The commit is saved; run 'git push' later.")
 
 
 def main() -> None:
@@ -138,6 +152,8 @@ def main() -> None:
     numbers = choose(args, feed_numbers())
     if not numbers:
         print("Nothing to do: already published (use --redo to reprocess).")
+        if not args.no_push:
+            push()
         return
     print(f"Episodes to process: {numbers}")
     failed = []
