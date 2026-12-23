@@ -84,7 +84,10 @@
     "audio": "episodes/episode-007.m4a"
   },
   "8": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Josh"
+    },
     "title": "Why Digital Marketing Might Be the Most Underrated Outreach Tool (ft. Josh Wang)",
     "date": "2023-07-21",
     "duration": "00:47:07",
