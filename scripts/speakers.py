@@ -38,6 +38,11 @@ def name_speakers(items: list[dict], meta: dict, model, tokenizer) -> dict[str, 
     candidates = list(dict.fromkeys(HOSTS + first_names))
     if len(ids) == 1:
         # A solo episode: name the host only if something says who is talking.
+        everything = " ".join(i["text"] for i in items)
+        for host, other in (HOSTS, HOSTS[::-1]):
+            # "Sunny and I" can only be said by Manny, and the other way round.
+            if re.search(rf"\b{other} and I\b", everything):
+                return {ids[0]: host}
         opening = " ".join(i["text"] for i in items[:15]) + " " + meta.get("description", "")
         mentioned = [h for h in HOSTS if re.search(rf"\b{h}\b", opening)]
         return {ids[0]: mentioned[0]} if len(mentioned) == 1 else {}

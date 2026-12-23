@@ -19,7 +19,9 @@ the top of each page.
 
 - Episodes are published by `scripts/publish.py`, which needs no outside AI service.
   The pages that exist are the `episode-transcriptions/episode-NNN.md` files.
-- The first goal was episodes 1 to 10. The feed had 54.
+- Episodes 1 to 10 are published. The feed had 54. Speaker names were right on
+  the five conversation episodes (3, 4, 6, 8, 10), with an occasional turn given
+  to the wrong person.
 
 ## Rules
 
@@ -62,14 +64,16 @@ episodes are skipped and a finished Whisper pass is reused.
 length mismatch between the two speech models, or a looping phrase. The rejected
 text is left in `episode-transcriptions/raw/*.rejected.md`.
 
-To correct a published episode: add the mishearing to `corrections.json`, or a
-speaker's name to `episodes.json` (hand-written names win), then:
+To correct a published episode, add the mishearing to `corrections.json` (it
+applies to every episode, so keep rules specific), then:
 
 ```sh
-.venv/bin/python scripts/cleanup.py episodes/episode-002.m4a --episode 2
 python3 scripts/build_site.py
-git add -A && git commit -m "Fix episode 2" && git push
+git add -A && git commit -m "Fix transcripts" && git push
 ```
+
+To change a speaker's name, add it under that episode in `episodes.json`
+(hand-written names win), rerun `cleanup.py` for the episode, then build.
 
 Readers report mistakes with the "Give feedback" button, which opens a pre-filled
 GitHub issue: `gh issue list`.

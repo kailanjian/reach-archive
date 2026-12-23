@@ -1,6 +1,6 @@
 # How to Set Goals for Fall Outreach That Actually Reach Students
 
-Speakers: Speaker 1
+Speakers: Manny
 
 [00:12] Hi everyone, welcome to episode 9 of the Reach Podcast. Today I will be talking about something that may not be that exciting but necessary for anyone doing college ministry, and that is drumroll, please, planning. Yes, the dreaded word that elicits a bit of guilt, I'm sure, because planning as it pertains to our fall events is something we often feel behind in and even wait until the last minute and scramble to put something together for something we don't end up feeling too good about. I heard for some schools their dorm move-in is August 17th, so we are getting pretty close to the beginning of the school year.
 

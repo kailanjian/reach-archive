@@ -13,6 +13,8 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlencode
 
+from cleanup import apply_corrections
+
 ROOT = Path(__file__).resolve().parent.parent
 TRANSCRIPTS = ROOT / "episode-transcriptions"
 SITE = ROOT / "docs"
@@ -87,10 +89,16 @@ def main() -> None:
     ready = [(int(n), meta) for n, meta in catalog.items()
              if (TRANSCRIPTS / f"episode-{int(n):03}.md").exists()]
     ready.sort()
+    corrections = json.loads((ROOT / "corrections.json").read_text())
     items = []
     for i, (number, meta) in enumerate(ready):
         name = f"episode-{number:03}"
-        markdown = (TRANSCRIPTS / f"{name}.md").read_text()
+        source = TRANSCRIPTS / f"{name}.md"
+        markdown = source.read_text()
+        fixed = apply_corrections(markdown, corrections)
+        if fixed != markdown:  # so a new rule in corrections.json needs only a rebuild
+            source.write_text(fixed)
+            markdown = fixed
         speakers = re.search(r"^Speakers: (.+)$", markdown, re.M)
         nav = ['<a href="../index.html">All episodes</a>']
         if i > 0:

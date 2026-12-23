@@ -2,7 +2,7 @@
 
 Speakers: Manny
 
-[00:11] Hello everyone, this is episode seven of the Beach Podcast. My name is Manny and I am currently at Potomac House for SLT servant leadership training. There are a lot of flying insects here, so I need to close my mouth when I walk and lot of deer, which means ticks, but that's okay.
+[00:11] Hello everyone, this is episode seven of the Reach Podcast. My name is Manny and I am currently at Potomac House for SLT servant leadership training. There are a lot of flying insects here, so I need to close my mouth when I walk and lot of deer, which means ticks, but that's okay.
 
 [00:28] Last night I actually saw a deer and we both looked at each other frightened. Both of us literally had that deer-in-headlights look before we both ran off. That was a funny moment.
 
@@ -30,7 +30,7 @@ Speakers: Manny
 
 [04:55] So we gain knowledge through indirect experience, whether it's from our years spent in school, in a classroom, and particularly in college, to learn what other people have thought, and discovered, and created, or from our own direct experience through our successes and our failures. And we have continued to add to that knowledge database over time, and with enough experience, we feel safe because, to some degree, we eventually figure things out that, as long as I don't venture outside of my experience, I'll be okay, and it's comfortable, stable place to be in. So to then go outside of the box is inherently risky because, naturally, as soon as you go outside of the box, you don't know what will happen, and with that, the possibility that you might fail.
 
-[05:40] So subconsciously, fear starts to creep in along with uncertainty and doubt. Now, when Sonny and I planted our church in Austin, we had a certain knowledge and experience regarding college ministry, and with those constraints we attempted things. And so that first week at UT we flyer-ed, we played basketball in the gym, we met people at the cafes and then invited students to our TFN, our weekly Bible study called The Friday Night.
+[05:40] So subconsciously, fear starts to creep in along with uncertainty and doubt. Now, when Sunny and I planted our church in Austin, we had a certain knowledge and experience regarding college ministry, and with those constraints we attempted things. And so that first week at UT we flyer-ed, we played basketball in the gym, we met people at the cafes and then invited students to our TFN, our weekly Bible study called The Friday Night.
 
 [06:05] Now, why did we do this? Because that's what's worked in the past and that's what we knew. We weren't going to be crazy, especially as we were just starting out.
 

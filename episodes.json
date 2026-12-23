@@ -96,7 +96,9 @@
     "audio": "episodes/episode-008.m4a"
   },
   "9": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "How to Set Goals for Fall Outreach That Actually Reach Students",
     "date": "2023-07-26",
     "duration": "00:22:32",
