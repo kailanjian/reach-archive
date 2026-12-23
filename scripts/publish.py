@@ -103,8 +103,12 @@ def process(number: int, args) -> bool:
         print(f"\nEpisode {number} NOT published:\n  " + "\n  ".join(found))
         rejected = TRANSCRIPTS / "raw" / f"{audio.stem}.rejected.md"
         page.rename(rejected)
+        times = page.with_suffix(".times.json")
         if previous:
             page.write_text(previous)
+            run(PYTHON, "scripts/times.py")
+        else:
+            times.unlink(missing_ok=True)
         print(f"Read {rejected}; rerun with --anyway to publish it.")
         return False
     return True

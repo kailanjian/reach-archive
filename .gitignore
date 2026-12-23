@@ -7,7 +7,7 @@
 *.part
 
 # Machine-local or regenerable
-vendor/
+/vendor/
 .venv/
 __pycache__/
 .DS_Store

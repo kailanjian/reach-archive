@@ -281,6 +281,8 @@ def main() -> None:
     out = OUT / f"{args.audio.stem}.md"
     speakers = ", ".join(meta.get("speakers", {}).get(s, names[s]) for s in labels)
     out.write_text(f"# {meta['title']}\n\nSpeakers: {speakers}\n\n" + "\n\n".join(body) + "\n")
+    from times import write as write_times  # here because times.py imports this file
+    write_times(args.audio.stem)
     print(f"{out} ({len(paras)} paragraphs)")
 
 

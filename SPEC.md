@@ -63,7 +63,10 @@ that improves the score without showing the text is more accurate.
 | `episodes/` | Downloaded audio (ignored) |
 | `episode-transcriptions/episode-NNN.md` | Clean transcripts (committed, source for the site) |
 | `episode-transcriptions/raw/` | Word timings and speaker turns (ignored, regenerable) |
+| `episode-transcriptions/episode-NNN.times.json` | Start time of every sentence (committed) |
 | `docs/` | The website |
+| `docs/vendor/` | Search model and ONNX runtime, served by the site (committed, not generated) |
+| `web/` | Search JavaScript; the build copies it into `docs/` |
 | `scripts/` | The pipeline |
 | `vendor/FluidAudio/`, `.venv/` | Built locally by `scripts/setup.sh` (ignored) |
 
@@ -119,7 +122,35 @@ GitHub issue: `gh issue list`.
      Parakeet's word timings hide pauses)
    - proofread with Qwen3.5 4B, keeping only small safe edits
    - `speakers.py`: the model matches voices to the hosts and "(ft. ...)" guests
-5. **Build** (`build_site.py`): plain HTML and CSS, no JavaScript.
+5. **Build** (`build_site.py`): plain HTML and CSS; the only JavaScript is search
+   on the home page. It runs `build_search.py` at the end.
+
+## Search
+
+Everything runs in the reader's browser; there is no backend.
+
+- `times.py` matches the final words back to the raw word timings and saves a
+  time per sentence. Sentences get anchors (`episode-001.html#t644`), and each
+  paragraph timestamp opens Spotify with `?t=SECONDS`. It is styled as plain grey
+  text on purpose.
+- `build_search.py` cuts transcripts into passages of about 90 words with one
+  sentence of overlap and embeds them with bge-small-en-v1.5 (quantized, 384
+  numbers stored as int8) into `docs/search/`. Only changed episodes are redone.
+- After the home page loads, `web/search-worker.js` downloads the model, runtime
+  and index. `web/search-core.js` ranks by meaning plus a small keyword score
+  (BM25), then picks the closest sentence in each result to highlight.
+- The browser tokenizer in `search-core.js` must match the Python one. Both use
+  `docs/vendor/bge-small/vocab.txt` and the same model file.
+
+To rebuild: `python3 scripts/build_site.py` (or
+`.venv/bin/python scripts/build_search.py --all` to re-embed everything; needed
+after changing the model or how text is embedded).
+
+To test: `node scripts/test_search.mjs` runs the site's own search code on
+`scripts/search_questions.json`. On 23 December 2026, with 10 episodes, the right
+passage was in the top 5 for 18 of 21 questions and first for 12. The questions
+were written by Claude from the transcripts, so real readers will likely do worse.
+Keyword weights from 0.05 to 0.25 and adding episode titles made no clear difference.
 
 ## Performance (M1 Pro, 16 GB, on battery)
 
@@ -178,6 +209,6 @@ updates the site.
 ## Ideas for later (none started)
 
 - Publish the remaining episodes (`scripts/publish.py --through 54`, plugged in).
-- Search across transcripts; click a timestamp to jump to the audio.
+- Written answers to questions, from a local model reading the retrieved passages.
 - Episode summaries and topic tags from the local model.
 - A second-opinion pass that flags words where Parakeet and Whisper disagree.

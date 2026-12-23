@@ -9,11 +9,14 @@ docs/ is generated: edit this script, not the HTML.
 import html
 import json
 import re
+import shutil
+import subprocess
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlencode
 
-from cleanup import apply_corrections
+from cleanup import apply_corrections, timestamp
+from times import timed
 
 ROOT = Path(__file__).resolve().parent.parent
 TRANSCRIPTS = ROOT / "episode-transcriptions"
@@ -22,8 +25,8 @@ TITLE = "REACH Podcast Archive"
 ISSUES = "https://github.com/kailanjian/reach-archive/issues/new"
 
 CSS = """
-:root { color-scheme: light dark; --muted: #666; --line: #ddd; --link: #0a58ca; }
-@media (prefers-color-scheme: dark) { :root { --muted: #9a9a9a; --line: #333; --link: #7ab0ff; } }
+:root { color-scheme: light dark; --muted: #666; --line: #ddd; --link: #0a58ca; --mark: #fff0a8; }
+@media (prefers-color-scheme: dark) { :root { --muted: #9a9a9a; --line: #333; --link: #7ab0ff; --mark: #5c4b00; } }
 body { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; font: 1.05rem/1.65 system-ui, sans-serif; }
 a { color: var(--link); }
 h1 { line-height: 1.25; }
@@ -31,7 +34,14 @@ h1 { line-height: 1.25; }
 ol.episodes { list-style: none; padding: 0; }
 ol.episodes li { border-top: 1px solid var(--line); padding: 1rem 0; }
 .spotify, .feedback { display: inline-block; margin-right: .5rem; border: 1px solid var(--line); border-radius: 2rem; padding: .35rem 1rem; text-decoration: none; }
-time { display: block; font-variant-numeric: tabular-nums; }
+.time { display: block; width: fit-content; color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; text-decoration: none; }
+.s { scroll-margin-top: 4rem; }
+.s:target, mark { background: var(--mark); color: inherit; border-radius: .2rem; }
+#search { box-sizing: border-box; width: 100%; font: inherit; padding: .55rem 1rem; border: 1px solid var(--line); border-radius: 2rem; }
+#results { list-style: none; padding: 0; }
+#results li { border-top: 1px solid var(--line); padding: .8rem 0; }
+#results a { color: inherit; text-decoration: none; display: block; }
+#results strong { color: var(--link); }
 footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; }
 """
 
@@ -68,15 +78,17 @@ def nice_date(iso: str) -> str:
     return f"{d:%B} {d.day}, {d.year}"
 
 
-def transcript_html(markdown: str) -> str:
-    """Convert the Markdown that cleanup.py writes: '[mm:ss] **Name:** text' blocks."""
+def transcript_html(paragraphs: list[dict], spotify: str) -> str:
+    """Each sentence gets an anchor; each timestamp quietly opens Spotify there."""
     out = []
-    for block in markdown.split("\n\n"):
-        match = re.match(r"\[(\d+:\d\d)\] (?:\*\*(.+?):\*\* )?(.+)", block.strip(), re.S)
-        if match:
-            stamp, speaker, text = match.groups()
-            label = f"<strong>{html.escape(speaker)}:</strong> " if speaker else ""
-            out.append(f"<p><time>{stamp}</time>{label}{html.escape(text)}</p>")
+    joint = "&" if "?" in spotify else "?"
+    for p in paragraphs:
+        label = f"<strong>{html.escape(p['speaker'])}:</strong> " if p["speaker"] else ""
+        text = " ".join(f'<span class="s" id="{anchor}">{html.escape(sentence)}</span>'
+                        for anchor, _, sentence in p["sentences"])
+        link = html.escape(f"{spotify}{joint}t={p['start']}")
+        out.append(f'<p><a class="time" href="{link}" target="_blank" rel="noopener">'
+                   f'{timestamp(p["start"])}</a>{label}{text}</p>')
     return "\n".join(out)
 
 
@@ -111,7 +123,7 @@ def main() -> None:
 {feedback(f"Episode {number}: ", f"Page: episode {number}, {meta['title']}" + chr(10) + "Timestamp:" + chr(10) + "What is wrong:" + chr(10))}</p>
 <p class="meta">{nice_date(meta['date'])} · {meta['duration']}{' · ' + html.escape(speakers.group(1)) if speakers else ''}</p>
 <main>
-{transcript_html(markdown)}
+{transcript_html(timed(name, markdown), meta["spotify_url"])}
 </main>
 <p>Spotted a mistake? {feedback(f"Episode {number}: ", f"Page: episode {number}" + chr(10) + "Timestamp:" + chr(10) + "What is wrong:" + chr(10))}</p>
 <nav>{' · '.join(nav)}</nav>"""
@@ -122,11 +134,22 @@ def main() -> None:
     body = f"""<h1>{TITLE}</h1>
 <p>Transcripts of <a href="https://open.spotify.com/show/2BqMVUVsc4Dr3lx9YFf69v">REACH, a college ministry podcast</a>.</p>
 <p>{feedback("Feedback: ", "")}</p>
+<p><input id="search" type="search" placeholder="Loading Search..." aria-label="Search the episodes" autocomplete="off" disabled></p>
+<p id="status" class="meta" role="status"></p>
+<ul id="results"></ul>
 <ol class="episodes">
 {chr(10).join(items)}
-</ol>"""
+</ol>
+<script src="search.js" defer></script>"""
     (SITE / "index.html").write_text(page(TITLE, body, ""))
+    for source in (ROOT / "web").glob("*.js"):
+        shutil.copy(source, SITE / source.name)
     print(f"Built {len(ready)} episode page(s) in {SITE}")
+    python = ROOT / ".venv/bin/python"  # the indexer needs packages
+    if not python.exists():
+        print("Search index NOT updated: run scripts/setup.sh first.")
+        return
+    subprocess.run([str(python), str(ROOT / "scripts/build_search.py")], check=True)
 
 
 if __name__ == "__main__":
