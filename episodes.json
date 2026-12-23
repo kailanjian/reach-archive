@@ -11,7 +11,9 @@
     "audio": "episodes/episode-001.m4a"
   },
   "2": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "Don’t Be a Naysayer: Unlocking Innovation in Campus Ministry Strategy",
     "date": "2023-06-08",
     "duration": "00:15:12",
