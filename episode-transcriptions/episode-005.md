@@ -1,0 +1,91 @@
+# Timing Your Campus Evangelism: Reaching Students When They’re Most Spiritually Open
+
+Speakers: Manny
+
+[00:09] Hi everyone, my name is Manny and welcome to another edition of the Reach Podcast. We are on episode five. I'm looking forward to seeing everyone at ATR this weekend. We are going to have an exciting lineup of speakers with Steve Shadrach from VIA, formerly CMT, and Keith Weezer of Resonate and Dan Allan of Cru, and of course, our very own Pastor Ed.
+
+[00:33] And spoiler alert, we will be introducing a new app that a small crack team of people have been working on in our secret lab for the past two weeks, I believe. And hopefully this will galvanize all of us. So stay tuned.
+
+[00:46] And please pray for this weekend that it will be stirring for all of us. So today I wanted to talk about being strategic, not so much in terms of the how, but the when as it pertains to evangelism and outreach. Now you probably have heard of the phrase being in the right place at the right time.
+
+[01:06] Now I used to know a brother who epitomized that phrase because he had this uncanny ability to show up right as some scrumptious food was being served. Well, you may not have thought to apply this phrase to sharing the gospel or outreach because you might be thinking, "Isn't any time right?" And to borrow Jesus' phrase, "The right time for me has not yet come for you; any time is right." To demonstrate that even Jesus was mindful of the right timing of things. So I suppose theoretically you can walk up to anyone on a college campus and start sharing the gospel G-O-S-P-E-L, but here's the thing.
+
+[01:43] There are optimum times or opportunistic moments that we can share the gospel, and those tend to coincide with times and even seasons of a person's life when you are least stressed and consequently most open. Now some of you may be familiar with the Life Change Index. It's a chart that reveals just how a change in a person's life circumstance, depending on how significant that is, leads to a corresponding increase in the level of a person's stress. So for example, in the event of a death of a spouse, that is given a 100 according to their stress metric.
+
+[02:19] And other events are illness, which is a sixty-three, or change in your financial state, which is a thirty-eight, the beginning or end of school. Since that represents a transition, that's a twenty-six. So you get the picture.
+
+[02:31] Now, the point is that certain events in our lives affect the well-being and mental and physical health of a person. So, that the higher your life change score, it follows that the less open you will be toward any intrusion or interruption in your life. So, if you think about it, for the average 18-year-old entering college, there is a lot of change, especially for the incoming freshmen. They, in fact, experience a dramatic change in their social circle with the loss of mentors or a close family member.
+
+[03:05] Consequently, their Life Change Index is high, and if you were to start to chart a college student's openness level over the course of an academic year and kind of graph it out, you would get something like this where it starts relatively high at the beginning of fall. And even with the ebb and flow of a quarter or semester, there is a gradual slope downward as the year goes on. Now there's something called the Cycles of Momentum that Dan Allan of Cru, who recently came to our church in Boston, introduced. Now I included the chart in the College Resource Portal, which by the way has been continually updating and is undergoing a revamp, so you'll definitely want to check it out.
+
+[03:47] Now the Cycles of Momentum is this idea that not all times of the year are equally valuable as it relates to evangelism. And what he was getting at is that within a calendar year, a student's morale shifts. So at the beginning of a quarter or a semester, when morale is high and student stress level is low, there is a big evangelistic push.
+
+[04:10] Now for Crew, they divided the year into four quarters, so this doesn't refer to the quarter-at-quarter schools. So for them, the emphasis of the first quarter is contact, that is exposure and evangelism, gathering as many people as possible and getting them into Bible study groups and offering a big fall retreat to reach the Christian students. Now, their objective is that by the end, the student says, "Well, this is what I want to be involved in." And for the second quarter, it is consolidating, that is consolidating the fruit of the first quarter by ramping up on training opportunities for the students and ending up by putting on their winter retreat.
+
+[04:52] And the third quarter is to capitalize on the momentum and commitments made at the winter retreat and then to challenge the students to go and share their faith. Though the fourth quarter is the continuation of their commitments by prepping the students for the summer, which includes leveling up the challenge through summer mission projects and other intense evangelistic experiences. So four Cs to represent the four goals for each quarter: Contact, consolidate, capitalize, and continue.
+
+[05:21] Now I can see how having these goals for each quarter, even if it's intuitive to you, it's helpful, particularly as you plan for your ministry. Now, years ago, when I did my first college ministry workshop, Sunny and I came up with this graph where we detailed when the students were most open spiritually, relationally within the course of a semester, which is no surprise.
+
+[05:46] The high point was week zero, that is during welcome week. School hasn't started yet, and they obviously don't have homework or tests or other time commitments, which is why that the first few days of school are so important for us to be out there to engage in spiritual conversations or to start to build relationships with students on campus. Because after that first day, and with each ensuing day, the likelihood of them being open to you diminishes. Now, so we can't miss this window.
+
+[06:17] Now, this does doesn't mean that you can't reach students at other times of the year, but we just need to understand the flow. And I would urge you to go month by month, even week by week, writing down when would a student likely be most stressed on your campus and consequently least open.
+
+[06:36] And you can start with the big midterm dates, for example, chemistry and the STEM classes, but list those dates and put it on the calendar and then list the big events on the school calendar that they might be invested in or occupied with. Back in two thousand eight in Austin when we first started at UT, we didn't appreciate, like us Californians, the importance of football in a state like Texas. And particularly this one weekend called the Red River Rivalry.
+
+[07:07] It was the big football game between Oklahoma and Texas that was held three and a half hours away in Dallas. Now we saw that we missed this opportunity to appreciate this when the Friday of that big game, no one showed up to our T-F-N, and then we realized, "Oh, okay, well, students are invested not only in this game, but are aren't very open to whatever we offer most weeks of the football season, which was a problem when the entire fall semester has football every weekend."
+
+[07:39] So we underestimated how much the campus life was vested in football. That campus rhythm definitely had an effect on our ability to reach the students. So understanding the rhythms of your campus and then of a student's stress level and openness at different points in the quarter or semester, then is crucial to not only how you can build a relationship with a student, but more significantly in determining when you may be able to share the gospel with them. So before that first midterm, they will be stressed. But after, that's the time when they might be slightly more open to doing something or having a more relaxed conversation with you about life and God.
+
+[08:24] Again, most people intuitively understand this, but my experience is that a lot of people fail to take advantage of these opportune times. And then there is the reset before Thanksgiving. Again, I know people have midterms after or before, but still it's the holidays. People are looking forward to eating that Thanksgiving meal, so consequently, they're more open. Now, on a ministry group scale, you can take advantage of such periods like the Thanksgiving weekend that I mentioned at UCLA; we capitalized on the Thanksgiving weekend before the students went home by doing two ministry group-wide outreach events a week before Thanksgiving. Now, those two events turned out to be the highest turnouts of the year.
+
+[09:08] So the rhythms differ, of course, for each school. So find out what's going on at your school and chart it out. The extent that you do this, the more prepared you will be for things that are happening this fall.
+
+[09:20] And you know how it is. The schedule is so unforgiving. And if you're not ready, you're not aware of the schedule, come that crucial weekend, it you might be like us where we didn't anticipate the Red River rivalry weekend. And it's hard to do something at that moment to capitalize on and seize upon what's going on.
+
+[09:41] So we need to be prepared because of what Dan Allan said during our training in Boston, that is perhaps the he said that this is one of the more spiritually open periods in quite a while in terms of generation. Now, in an October 2022 Barna survey of over 2,000 U.S. Adults, three out of four, that's 74% say they want to grow spiritually. Additionally the same proportion, about well, roughly the same, seventy-seven percent say they believe in a higher power, and then forty-four percent say they are more open to God today than before the pandemic.
+
+[10:21] Now, though religious affiliation and church attendance continues to decline, the spiritual openness and curiosity of people are on the rise across every generation or age group of people. In fact, we see in this data an unprecedented desire to grow spiritually, a belief in a spiritual or supernatural dimension, and a belief in God or a higher power. Now, this corroborates the stats from Dan Allan, who said that what they are seeing at Cru in their data is that though they may not be reaching as many students as they used to pre-Pandemic, the people they are now reaching post-Pandemic are more responsive to the gospel and they are seeing a greater proportion of decisions for Christ.
+
+[11:10] In their 2021-2022 campus ministry outcome data. In fact, he noted that worldwide through Crew, fifty-five million people heard the gospel. Now, of course, that's through online outreach. It's not just in-person outreach.
+
+[11:25] But out of that, one million became Christian. Now that may not feel like such a high proportion, but the fact of the matter is, one million people made decisions to follow Jesus. And his contention is that people are in fact open, which makes it imperative that we understand our campus rhythm because the extent that you take advantage of these narrow windows in a student's life where they are least stressed, therefore, most open.
+
+[11:53] It could be the difference between sharing the gospel with them and them responding, or them tragically missing opportunities to hear the gospel year after year in college. Now, we all understand that even among the different demographic demographics of people out there who are open, the age group that seems to be most open is during their youth years. And anyone who has done youth ministry can attest to this.
+
+[12:18] So the way I see it, in a couple months, these youth students who are currently high school seniors will be entering college at a time when they have the least amount of stress, especially during that first seventy-two hours as of school, as Pastor Brian Smith of Hope Church says. it. And I know that we have typically taken advantage of this by offering events during Welcome Week and in and inviting them to things like boat board games and boba sports on the lawn, and we may get to know someone and ultimately invite them out to our Sunday and Friday or our next offering.
+
+[12:56] And that has been very fruitful over the years. But what if we also had in mind that during this spiritually open period, to more intentionally engage in spiritual conversation with them? So start with I four.
+
+[13:10] Some of you know this. I introduced family, occupation, or major, upbringing, and religion. Let's get to the R part.
+
+[13:20] And you might land on a spiritual soft spot that will provide you an opening to share the GOSPL right there while you are sipping boba at the board games in boba.
+
+[13:30] In fact, given the fact that a low percentage of people end up checking out our next event, this may be the one shot that you have to share the gospel with them. And of course, it's not just the fall, but during the more if we want to actually spell out the weeks in a year where where the Life Change Index is low for a student, then we can offer events or share the gospel during those periods and then build our own Cycles of Momentum, maybe even coming up with a theme word or phrase for each month, like "Gospel Conversations" first quarter, or "Strengthen the Core" the second quarter, "Call for Commitment" in the third quarter, and "On Mission" the fourth quarter. Now I just made that up, but you get the point.
+
+[14:18] Your ministry can chart the graph and see what you come up with for your campus. Now we've started offering events network or region-wide, like SLT and WinterVision, and recently started offering again the summer mission projects. And not surprisingly, these have been incredibly spiritually forging times because seeing these events through the Cycles of Momentum, this is when they were ready to hear, because steadily they've been built into throughout the year, and they are happen to be the most open and available, least amount of stress.
+
+[14:55] So use these periods, even pockets of small time during the school year, to offer to do course one-on-one or read the Bible together, or read an apologetics book, or devotional book, or memorize verses with your student. I remember the Penn team in Philadelphia found a narrow window of winter break to teach these students course 101 over Zoom, and it was probably the only time they had to consider the gospel and have a kind of an unhurried time of processing. So let's think about right now.
+
+[15:28] What can you do now? You can plan. And please do.
+
+[15:32] But one thing you can also try is to go out on campus now because guess what? It's the summer. And they are the most free now.
+
+[15:41] And even if they have internships and are taking summer school, for the most part, they are more free than during the school year. At least mentally, emotionally, they feel that way. And for the incoming freshmen, this summer is particularly free.
+
+[15:56] In fact, your campus might have a summer orientation going on right now for these incoming students. These students are free because it's after graduation, after AP exams. They're just chilling.
+
+[16:09] And so these students are around, and if they come to stump summer orientation, this can be an opportunity for you to reach them. There are students around here in Boston at Boston University. We noticed that they're going full force the campus with many different summer orientation events, and we see all of this red because BU has school colors are red, and we started doing outreach to them this summer.
+
+[16:37] Now in Boston, we set a goal as a ministry team, including students, of a thousand gospel conversations by the end of the year, and we started this past Sunday by going out after service into different campuses in Boston, knowing that summer is a relaxed time. And in all, we had fifty-nine gospel conversations in a matter of around two hours. And that is shared the full gospel: G-O-S-P-E-L.
+
+[17:02] So I just would encourage you to go out during this optimum time, do the solarium or the Perspective Cards or Cookies for a Question and Spiritual Surveys. And if they are ready, don't hesitate to ask the Golden Question, as Steve Shadrach said in Fuel in the Flame, what is the most important question you could ever ask someone? And he said, the one that changes their eternal destiny.
+
+[17:24] So, ask the golden question. I want to end this edition of the podcast with a story. I went out to campus first day of Welcome Week back when I was ministering at UC Berkeley, and I ran into this student from the state of Ohio in the dining hall.
+
+[17:40] I sat down and I across from him and I asked him what he was reading. Now I know this sounds eerily similar to the Ethiopian eunuch story in Acts eight, but this actually happened. He said he answered me like books about Christianity that he'd started reading back in Ohio just before coming to college, and he told me he was an atheist and that a Christian friend recommended to him to investigate now when he has time before college starts. That makes sense. He was most free.
+
+[18:08] So he got some books and he started reading and he had them stacked up on the table in the dining hall. And he said, "Do you know anyone who can explain this to me?" And I said, "Actually, I may be of help." And we talked through the gospel and Christianity. And that semester, he decided to take course one-on-one, and a few months later he accepted Christ. So yeah, praise the Lord for that. I want to encourage you; there may be future students like that you may meet this fall, but even before that, there may be such a student right now in a dining hall or on campus this summer.
+
+[18:46] So I encourage you to study your campus, know the Life stress Index for the students at your school, and at what periods it's at the lowest, determine those times and take advantage of it and whether it's by putting on strategic events or personal evangelism, be deliberate about doing something. Anything. Because as Paul Worcester says, the best kind of evangelism is the kind that you do.
+
+[19:13] So let's pray for each other and see you at ATR. That's it for today's edition of the Reach Podcast. See you next time.

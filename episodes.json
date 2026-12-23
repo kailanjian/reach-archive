@@ -43,7 +43,9 @@
     "audio": "episodes/episode-004.m4a"
   },
   "5": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "Timing Your Campus Evangelism: Reaching Students When They’re Most Spiritually Open",
     "date": "2023-06-27",
     "duration": "00:19:31",
