@@ -126,7 +126,8 @@ def main() -> None:
 {transcript_html(timed(name, markdown), meta["spotify_url"])}
 </main>
 <p>Spotted a mistake? {feedback(f"Episode {number}: ", f"Page: episode {number}" + chr(10) + "Timestamp:" + chr(10) + "What is wrong:" + chr(10))}</p>
-<nav>{' · '.join(nav)}</nav>"""
+<nav>{' · '.join(nav)}</nav>
+<script src="../suggest.js" defer></script>"""
         (SITE / "episodes" / f"{name}.html").write_text(page(f"{meta['title']} | {TITLE}", body, "../"))
         items.append(f'<li><a href="episodes/{name}.html">{number}. {html.escape(meta["title"])}</a>'
                      f'<div class="meta">{nice_date(meta["date"])} · {meta["duration"]}</div></li>')

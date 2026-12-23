@@ -99,7 +99,9 @@ git add -A && git commit -m "Fix transcripts" && git push
 To change a speaker's name, add it under that episode in `episodes.json`
 (hand-written names win), rerun `cleanup.py` for the episode, then build.
 
-Readers report mistakes with the "Give feedback" button, which opens a pre-filled
+On a transcript page, clicking a word or highlighting text offers "Suggest a
+fix" (`web/suggest.js`), which opens a pre-filled GitHub issue with a link to the
+sentence. Readers also report mistakes with the "Give feedback" button, which opens a pre-filled
 GitHub issue: `gh issue list`.
 
 ## How it works
