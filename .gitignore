@@ -1,0 +1,15 @@
+# Audio is the publisher's copyrighted material: never commit it.
+/episodes/
+*.m4a
+*.mp3
+*.wav
+*.aiff
+*.part
+
+# Machine-local or regenerable
+vendor/
+.venv/
+__pycache__/
+.DS_Store
+episode-transcriptions/raw/
+episode-transcriptions/*-sample-*

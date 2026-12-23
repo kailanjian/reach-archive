@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; --muted: #666; --line: #ddd; --link: #0a58ca; }
+@media (prefers-color-scheme: dark) { :root { --muted: #9a9a9a; --line: #333; --link: #7ab0ff; } }
+body { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; font: 1.05rem/1.65 system-ui, sans-serif; }
+a { color: var(--link); }
+h1 { line-height: 1.25; }
+.meta, .note, footer, time { color: var(--muted); font-size: .9rem; }
+ol.episodes { list-style: none; padding: 0; }
+ol.episodes li { border-top: 1px solid var(--line); padding: 1rem 0; }
+.spotify { display: inline-block; border: 1px solid var(--line); border-radius: 2rem; padding: .35rem 1rem; text-decoration: none; }
+time { display: block; font-variant-numeric: tabular-nums; }
+footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; }
