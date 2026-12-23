@@ -110,7 +110,7 @@ Single session, 5 runs each (Whisper: 1), so treat small differences as noise.
 
 - Episode 1 was spot-checked against Whisper large-v3-turbo at doubtful places,
   not proofread against the audio end to end. Expect some errors.
-- Known unresolved phrases in episode 1: "bums or brothers group", "We have ATR",
+- Known unresolved phrases in episode 1: "We have ATR",
   "EDM conference", "p publicity". They need a human ear.
 - The proofreader may only change punctuation, capitals, hyphenation and
   near-identical words. Without that limit it changed "Mills" to "Myles" and

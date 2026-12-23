@@ -38,7 +38,7 @@ Speakers: Manny
 
 [10:10] Like last year, we had on average about five to six students coming weekly to our Bible study, and it wasn't with a whole lot of fanfare. It was just a Bible study. And it was initiated by this student who had a heart to just start such a gospel community on his campus. And then we helped this student kick off an event at the beginning of the in January this past year with a special talk on the pursuit of happiness, and then fifteen students came. So that's exactly the sort of thing that the students couldn't have pulled off on their own, but they did all the p publicity for it.
 
-[10:44] So a few of these Holt students who have been coming to that Bible study made the transition to our Sunday service and even came to our Northeast winter retreat this past February. And now some of them are even part of our bums or brothers group here in Boston. So praise the Lord. So you know, I bring that up because man, like someone was praying for this nondescript campus.
+[10:44] So a few of these Holt students who have been coming to that Bible study made the transition to our Sunday service and even came to our Northeast winter retreat this past February. And now some of them are even part of our Bums or brothers group here in Boston. So praise the Lord. So you know, I bring that up because man, like someone was praying for this nondescript campus.
 
 [11:09] And then this student was praying as well. And then it turns out that we were able to go and share the gospel on this campus. And so, man, I want to challenge everyone out there listening, just prayer-walk your campus or prayer-walk any campus near your campus. And I think today is as good a day as any.
 
