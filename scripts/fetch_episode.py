@@ -29,10 +29,24 @@ def get(url: str) -> bytes:
         return response.read()
 
 
+def feed() -> bytes:
+    """The RSS feed, or the last copy seen if there is no connection."""
+    cache = ROOT / "episodes/feed.xml"
+    try:
+        data = get(FEED)
+    except OSError:
+        if not cache.exists():
+            raise
+        return cache.read_bytes()
+    cache.parent.mkdir(exist_ok=True)
+    cache.write_bytes(data)
+    return data
+
+
 def feed_episodes() -> dict[int, ET.Element]:
     """Episode number (taken from titles like "S2:23 | ...") to RSS item."""
     episodes = {}
-    for item in ET.fromstring(get(FEED)).find("channel").findall("item"):
+    for item in ET.fromstring(feed()).find("channel").findall("item"):
         match = re.match(r"\s*(?:S\d+:)?(\d+)\s*\|", item.findtext("title", ""))
         if match:
             episodes[int(match.group(1))] = item
@@ -48,6 +62,11 @@ def main() -> None:
             print(f"{number:3}  {item.findtext(ITUNES + 'duration')}  {item.findtext('title')}")
         return
     number = int(sys.argv[1])
+    catalog = json.loads(CATALOG.read_text()) if CATALOG.exists() else {}
+    known = catalog.get(str(number), {})
+    if known.get("spotify_url") and (ROOT / known.get("audio", "missing")).is_file():
+        print(f"{ROOT / known['audio']}\n{known['title']}\n{known['spotify_url']}")
+        return  # already downloaded: no connection needed
     if number not in episodes:
         sys.exit(f"No episode {number} in the feed. Try --list.")
     item = episodes[number]
