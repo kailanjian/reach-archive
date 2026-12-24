@@ -369,7 +369,10 @@
     "audio": "episodes/episode-031.m4a"
   },
   "32": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Richard"
+    },
     "title": "Can Stargazing Open Students to God? A New Way to Reach Campuses (ft. Richard Pan)",
     "date": "2026-01-16",
     "duration": "00:43:01",
