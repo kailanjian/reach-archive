@@ -293,7 +293,12 @@
     "audio": "episodes/episode-025.m4a"
   },
   "26": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Sunny",
+      "S3": "Priscella",
+      "S4": "Andrew"
+    },
     "title": "How Following a Proven Playbook Freed a Small Team to Reach More International Students (ft. Andrew and Priscella Martinez)",
     "date": "2025-10-02",
     "duration": "00:31:07",
