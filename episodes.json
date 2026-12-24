@@ -628,7 +628,10 @@
     "audio": "episodes/episode-053.mp3"
   },
   "54": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Casey"
+    },
     "title": "Is There Evidence for Design in Nature? (ft. Casey Luskin of the Discovery Institute)",
     "date": "2026-12-22",
     "duration": "01:04:08",
