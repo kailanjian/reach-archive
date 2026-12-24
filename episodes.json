@@ -500,7 +500,10 @@
     "audio": "episodes/episode-042.m4a"
   },
   "43": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Paul"
+    },
     "title": "Worth It for the One: The Hope That Fuels Evangelism (ft. Paul Worcester of NAMB)",
     "date": "2026-06-24",
     "duration": "01:01:56",
