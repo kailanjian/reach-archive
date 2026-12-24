@@ -381,7 +381,10 @@
     "audio": "episodes/episode-032.m4a"
   },
   "33": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Dan"
+    },
     "title": "Why Young Men Need Hard Experiences (Not More Screens) to Grow (ft. Dan Kinder)",
     "date": "2026-01-29",
     "duration": "00:40:47",
