@@ -393,7 +393,10 @@
     "audio": "episodes/episode-033.m4a"
   },
   "34": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Thai"
+    },
     "title": "Why Reviving the Collegiate Day of Prayer Matters Today (ft. Thai Lam)",
     "date": "2026-02-10",
     "duration": "00:55:41",
