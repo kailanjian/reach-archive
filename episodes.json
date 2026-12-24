@@ -578,7 +578,11 @@
     "audio": "episodes/episode-049.m4a"
   },
   "50": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Will",
+      "S3": "Andrea"
+    },
     "title": "From Attenders to Leaders: Raising Student Leaders in College Ministry - Part 2 (ft. Will & Andrea Sam)",
     "date": "2026-10-12",
     "duration": "00:45:31",
