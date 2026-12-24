@@ -546,7 +546,9 @@
     "audio": "episodes/episode-046.m4a"
   },
   "47": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "Anchored: Why College Ministers Must Know Their Bible",
     "date": "2026-08-20",
     "duration": "00:18:23",
