@@ -557,7 +557,10 @@
     "audio": "episodes/episode-047.m4a"
   },
   "48": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Mark"
+    },
     "title": "The Power of High-Impact Events: From Spiritual Formation to Mission (ft. Mark Matlock, Sr. Fellow Barna, Dir. of Urbana)",
     "date": "2026-09-07",
     "duration": "00:58:42",
