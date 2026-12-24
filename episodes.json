@@ -535,7 +535,9 @@
     "audio": "episodes/episode-045.m4a"
   },
   "46": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "CALM: A Smarter Strategy for College Ministry",
     "date": "2026-08-06",
     "duration": "00:26:32",
