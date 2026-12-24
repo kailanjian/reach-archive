@@ -344,7 +344,9 @@
     "audio": "episodes/episode-029.m4a"
   },
   "30": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "How to Reach Hidden (Affinity) Student Groups Most Ministries Miss",
     "date": "2025-12-01",
     "duration": "00:17:45",
