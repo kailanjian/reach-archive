@@ -512,7 +512,9 @@
     "audio": "episodes/episode-043.mp3"
   },
   "44": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "Why a Fresh Look at Your Campus Matters",
     "date": "2026-07-08",
     "duration": "00:21:07",
