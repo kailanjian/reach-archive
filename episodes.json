@@ -405,7 +405,9 @@
     "audio": "episodes/episode-034.m4a"
   },
   "35": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "How Young Men Actually Build Brotherhood That Lasts - Ironmen (ft. Anthoni Jaramillo and Ryan Walsh)​",
     "date": "2026-02-26",
     "duration": "00:42:37",
