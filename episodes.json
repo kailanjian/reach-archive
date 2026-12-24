@@ -489,7 +489,9 @@
     "audio": "episodes/episode-041.m4a"
   },
   "42": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "BLI (Bible Leadership Institute): How Everyday Servanthood Shapes Kingdom Leaders (ft. 2025 BLIs)",
     "date": "2026-06-09",
     "duration": "00:52:10",
