@@ -330,7 +330,12 @@
     "audio": "episodes/episode-028.m4a"
   },
   "29": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Dan",
+      "S3": "Clarissa",
+      "S4": "Sunny"
+    },
     "title": "Why Mentorship Works Better Than Programs for Busy Students (ft. Dan and Clarissa Wong)",
     "date": "2025-11-20",
     "duration": "00:34:50",
