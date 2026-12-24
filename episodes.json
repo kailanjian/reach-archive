@@ -440,7 +440,12 @@
     "audio": "episodes/episode-037.m4a"
   },
   "38": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Sunny",
+      "S3": "Andrew",
+      "S4": "Violet"
+    },
     "title": "House Church as a Leadership Factory: Students Owning, Leading, and Being Raised up as Kingdom Workers - Part 2 (ft. Andrew and Violet Siegand)",
     "date": "2026-04-17",
     "duration": "00:50:21",
