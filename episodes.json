@@ -319,7 +319,9 @@
     "audio": "episodes/episode-027.m4a"
   },
   "28": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "How to Confidently Invite Someone to Follow Jesus",
     "date": "2025-11-06",
     "duration": "00:22:20",
