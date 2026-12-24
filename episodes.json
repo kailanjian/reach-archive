@@ -454,7 +454,11 @@
     "audio": "episodes/episode-038.m4a"
   },
   "39": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Robin",
+      "S3": "Laura"
+    },
     "title": "How the 'Simple Church' Is Reaching Canada's Campuses (ft. Robin and Laura Wallar of Lift Church)",
     "date": "2026-04-26",
     "duration": "01:14:31",
