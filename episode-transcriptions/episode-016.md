@@ -1,6 +1,6 @@
 # Why Real Relationships Take Time in College Ministry
 
-Speakers: Speaker 1
+Speakers: Manny
 
 [00:13] Hi everyone, welcome to episode 16 of the Reach Podcast. The quarter schools have started, and I'm excited about what God will do, and so we are praying for you guys.
 

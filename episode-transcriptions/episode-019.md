@@ -1,6 +1,6 @@
 # How Self-Forgetfulness Leads to Real Connection
 
-Speakers: Speaker 1
+Speakers: Manny
 
 [00:06] Hi everyone, welcome to episode 19 of the Reach Podcast. One of the areas that's been on my mind is to be better at connecting with others. And for that to happen, it will involve skills to be sure, like being a better listener, being more attentive, more present before others.
 

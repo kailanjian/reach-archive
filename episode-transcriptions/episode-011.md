@@ -1,6 +1,6 @@
 # Facing Fear and Stepping Out in Faith on Campus
 
-Speakers: Sunny
+Speakers: Manny
 
 [00:07] Hi everyone, welcome to episode eleven of the Reach Podcast. My name is Manny, and I am currently in New York City for the final day of SLT. We had a very encouraging time of sharing with the SLT students. We heard how each of the students shared the gospel on average of 10 to 15 times during this past month, and this last week alone, the combined number of times was around three hundred and sixty four.
 

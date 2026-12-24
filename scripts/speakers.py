@@ -39,6 +39,10 @@ def name_speakers(items: list[dict], meta: dict, model, tokenizer) -> dict[str, 
     if len(ids) == 1:
         # A solo episode: name the host only if something says who is talking.
         everything = " ".join(i["text"] for i in items)
+        # Someone introducing themselves outranks any indirect clue.
+        said = re.search(rf"\b[Mm]y name is ({'|'.join(HOSTS)})\b", everything)
+        if said:
+            return {ids[0]: said.group(1)}
         for host, other in (HOSTS, HOSTS[::-1]):
             # "Sunny and I" can only be said by Manny, and the other way round.
             if re.search(rf"\b{other} and I\b", everything):

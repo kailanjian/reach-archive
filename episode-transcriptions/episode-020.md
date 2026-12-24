@@ -1,6 +1,6 @@
 # Rethinking Your Campus Playbook: Max, Pro, or Air College Ministry?
 
-Speakers: Speaker 1
+Speakers: Manny
 
 [00:13] Hi, everyone, I'm here in the Bay Area for meetings. So as we begin the winter break, it's a time to talk about strategizing and planning for the coming year. We've been joking at our network directors' meetings. "Make college ministry great again."
 
