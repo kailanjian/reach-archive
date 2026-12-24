@@ -604,7 +604,10 @@
     "audio": "episodes/episode-051.m4a"
   },
   "52": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Todd"
+    },
     "title": "Only One Life: From Campus to the Nations (ft. Todd Ahrend, Director Travelling Team)",
     "date": "2026-11-15",
     "duration": "00:58:55",
