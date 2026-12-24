@@ -478,7 +478,9 @@
     "audio": "episodes/episode-040.m4a"
   },
   "41": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "CPIs (Church Plant Interns): Giving Your First Year After Graduation to God’s Mission (ft. 2025 CPIs)",
     "date": "2026-05-24",
     "duration": "00:49:43",
