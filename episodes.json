@@ -355,7 +355,12 @@
     "audio": "episodes/episode-030.m4a"
   },
   "31": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Bart",
+      "S3": "Keith",
+      "S4": "Sunny"
+    },
     "title": "How a Simple Filter is Opening Doors for the Gospel Worldwide (ft. Bart Smelley and Keith Back)",
     "date": "2025-12-22",
     "duration": "00:56:33",
