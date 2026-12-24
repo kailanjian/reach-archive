@@ -416,7 +416,9 @@
     "audio": "episodes/episode-035.m4a"
   },
   "36": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "How Career Mentorship Helps Students Find Direction and Faith",
     "date": "2026-03-16",
     "duration": "00:25:20",
