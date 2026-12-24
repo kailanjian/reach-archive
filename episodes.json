@@ -616,7 +616,10 @@
     "audio": "episodes/episode-052.mp3"
   },
   "53": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Gary"
+    },
     "title": "Open But Overcommitted: Reaching and Multiplying Gen Z (ft. Gary Stidham, Dir. of Texas BSM)",
     "date": "2026-12-08",
     "duration": "00:53:09",
