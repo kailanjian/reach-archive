@@ -467,7 +467,9 @@
     "audio": "episodes/episode-039.m4a"
   },
   "40": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny"
+    },
     "title": "How Evangelism Road Trips Can Spark Faith on Any Campus",
     "date": "2026-05-03",
     "duration": "00:27:32",
