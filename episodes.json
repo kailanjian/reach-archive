@@ -307,7 +307,10 @@
     "audio": "episodes/episode-026.m4a"
   },
   "27": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Dan"
+    },
     "title": "How to Reach Campuses No One Else Is Reaching (ft. Dan Allan of CRU)",
     "date": "2025-10-18",
     "duration": "00:47:41",
