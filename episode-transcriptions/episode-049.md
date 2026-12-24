@@ -1,6 +1,6 @@
 # Raise Up Student Leaders: A Plan to Multiply Campus Ministry - Part 1
 
-Speakers: Speaker 1
+Speakers: Manny
 
 [00:10] Hi everyone, welcome to episode forty-nine of the Reach Podcast. The fall season has begun for much of our college ministries and for the quarter schools. It is just beginning.
 
