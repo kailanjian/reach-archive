@@ -523,7 +523,10 @@
     "audio": "episodes/episode-044.m4a"
   },
   "45": {
-    "speakers": {},
+    "speakers": {
+      "S1": "Manny",
+      "S2": "Trace"
+    },
     "title": "Before the First Day: How Pre‑Freshman Retreats Are Keeping College Students in the Faith (ft. Trace Hamiter of Oaks)",
     "date": "2026-07-22",
     "duration": "00:59:24",
